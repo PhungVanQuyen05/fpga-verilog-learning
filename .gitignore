@@ -1,0 +1,15 @@
+*.vcd
+*.vvp
+*.out
+*.exe
+*.log
+*.jou
+*.wdb
+*.pb
+
+.cache/
+.runs/
+.sim/
+.hw/
+.ip_user_files/
+.gen/
